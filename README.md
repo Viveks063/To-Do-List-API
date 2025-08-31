@@ -1,4 +1,5 @@
 **Features**
+
 Full CRUD Operations: All essential features for a to-do list are implemented.
 
 Create Task: Add a new task with a description and an optional due date.
@@ -14,6 +15,7 @@ In-Memory Database: Uses the H2 In-Memory Database, which requires zero setup an
 Database Web Console: Includes a built-in H2 web console for viewing the database tables and data directly in your browser.
 
 **Tech Stack**
+
 Backend: Java 17, Spring Boot, Spring Data JPA
 
 Database: H2 In-Memory Database
